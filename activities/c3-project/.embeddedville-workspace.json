@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 2,
+  "provider": "github-codespaces",
+  "course": {
+    "number": 3,
+    "code": "C3",
+    "id": "freertos-event-resource-pipelines",
+    "title": "FreeRTOS Event and Resource Pipelines"
+  },
+  "activity": {
+    "id": "c3-project",
+    "kind": "project",
+    "dayLabel": "Final project",
+    "title": "Event-Driven Telemetry Pipeline"
+  },
+  "workspace": {
+    "repository": "ShuranXu/embeddedville-freertos-labs",
+    "branch": "course-3-pipelines",
+    "starterVersion": "2026.9-guided-api-labs-v2",
+    "devContainerPath": ".devcontainer/devcontainer.json",
+    "workingDirectory": "."
+  },
+  "activityScope": [
+    "c3-project"
+  ]
+}

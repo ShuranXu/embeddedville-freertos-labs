@@ -1,0 +1,90 @@
+{
+  "freertos-tasking-foundations": {
+    "c1-day-2-timed-counter": {
+      "commit": "dfccaccd1462a9e4153c2ff4079ba46b998aed87",
+      "branch": "course-1-day-02-timed-counter",
+      "starterVersion": "2026.9-guided-api-labs-v2"
+    },
+    "c1-day-5-priority-change": {
+      "commit": "656b7ced28cd5171ca7d75663cdc4dea1dce7940",
+      "branch": "course-1-day-05-priority-change",
+      "starterVersion": "2026.9-guided-api-labs-v2"
+    },
+    "c1-day-6-periodic-timing": {
+      "commit": "f59e454ca9de16c44b602004342a2d88aea1ab67",
+      "branch": "course-1-day-06-periodic-timing",
+      "starterVersion": "2026.9-guided-api-labs-v2"
+    },
+    "c1-project": {
+      "commit": "942995b388c83cfa1b979f045e0a942c05c319a1",
+      "branch": "course-1-tasking",
+      "starterVersion": "2026.9-guided-api-labs-v2"
+    }
+  },
+  "freertos-communication-synchronization": {
+    "c2-day-8-queue-backpressure": {
+      "commit": "0038810a7ca37e7f35e390e9c5bd1029191b1f39",
+      "branch": "course-2-day-08-queue-backpressure",
+      "starterVersion": "2026.9-guided-api-labs-v2"
+    },
+    "c2-day-9-isr-queue-handoff": {
+      "commit": "84dd61a4969d62b4f775c0234c538117a28157a2",
+      "branch": "course-2-day-09-isr-queue-handoff",
+      "starterVersion": "2026.9-guided-api-labs-v2"
+    },
+    "c2-day-13-priority-inheritance": {
+      "commit": "3179996e8c6282c06cfb1dea85e96a7a3848ecb2",
+      "branch": "course-2-day-13-priority-inheritance",
+      "starterVersion": "2026.9-guided-api-labs-v2"
+    },
+    "c2-project": {
+      "commit": "78b3153bda9cc7be2df5efafdacec9c1974c7bfb",
+      "branch": "course-2-communication",
+      "starterVersion": "2026.9-guided-api-labs-v2"
+    }
+  },
+  "freertos-event-resource-pipelines": {
+    "c3-day-15-event-groups": {
+      "commit": "7b85d9ae11193e3fef31e2cdb9d3571e7bbbf9ae",
+      "branch": "course-3-day-15-event-groups",
+      "starterVersion": "2026.9-guided-api-labs-v2"
+    },
+    "c3-day-17-stream-message-buffers": {
+      "commit": "37637a103f67c9bcbec7b49268de34d05ed9d9c4",
+      "branch": "course-3-day-17-stream-message-buffers",
+      "starterVersion": "2026.9-guided-api-labs-v2"
+    },
+    "c3-day-18-software-timers": {
+      "commit": "4ad7cb434a8ba86cf559a99812d822da9f0c51e3",
+      "branch": "course-3-day-18-software-timers",
+      "starterVersion": "2026.9-guided-api-labs-v2"
+    },
+    "c3-project": {
+      "commit": "a0699545f18d97a9ac697199f6dfe28a7679ada4",
+      "branch": "course-3-pipelines",
+      "starterVersion": "2026.9-guided-api-labs-v2"
+    }
+  },
+  "freertos-reliability-low-power": {
+    "c4-day-23-runtime-debugging": {
+      "commit": "9a8e91de1fa9618966dfd993afaecc8ad01a5c6d",
+      "branch": "course-4-day-23-runtime-debugging",
+      "starterVersion": "2026.9-guided-api-labs-v2"
+    },
+    "c4-day-24-power-policy": {
+      "commit": "0d58f795d4ad5f0d01e5aff224fa49884c1963db",
+      "branch": "course-4-day-24-power-policy",
+      "starterVersion": "2026.9-guided-api-labs-v2"
+    },
+    "c4-day-26-runtime-trace": {
+      "commit": "5b09a134d1d4f5b5ab63f00f66f4fdbde167bd57",
+      "branch": "course-4-day-26-runtime-trace",
+      "starterVersion": "2026.9-guided-api-labs-v2"
+    },
+    "c4-project": {
+      "commit": "a870e20e36e3eb8390891f060c946274374baf14",
+      "branch": "course-4-reliability",
+      "starterVersion": "2026.9-guided-api-labs-v2"
+    }
+  }
+}

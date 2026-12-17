@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 2,
+  "provider": "github-codespaces",
+  "course": {
+    "number": 4,
+    "code": "C4",
+    "id": "freertos-reliability-low-power",
+    "title": "FreeRTOS Reliability and Low-Power Systems"
+  },
+  "activity": {
+    "id": "c4-day-24-power-policy",
+    "kind": "lab",
+    "dayLabel": "Day 24",
+    "title": "Power policy"
+  },
+  "workspace": {
+    "repository": "ShuranXu/embeddedville-freertos-labs",
+    "branch": "course-4-day-24-power-policy",
+    "starterVersion": "2026.9-guided-api-labs-v2",
+    "devContainerPath": ".devcontainer/devcontainer.json",
+    "workingDirectory": "."
+  },
+  "activityScope": [
+    "c4-day-24-power-policy"
+  ]
+}
